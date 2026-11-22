@@ -1,0 +1,54 @@
+---
+title: "IDESPINDOLA SISTEMAS"
+format: html
+---
+
+::: {.content-block}
+<span class="eyebrow">Tecnologia e inteligência fiscal municipal</span>
+
+# IDESPINDOLA SISTEMAS
+
+Sistemas especialistas que unem conhecimento tributário, contabilidade e tecnologia para organizar informações, apoiar decisões e reduzir o trabalho repetitivo da Administração Tributária Municipal.
+
+Fundada por Igor da Silva Espindola, contador e desenvolvedor do Sistema de Controle e Análise Tributária do ISS.
+
+[<i class="bi bi-play-circle"></i> Assistir à apresentação](https://youtu.be/fqbky3MAeWc){.button .primary}
+[<i class="bi bi-envelope"></i> Solicitar apresentação](mailto:igorespindola91@gmail.com?subject=Apresenta%C3%A7%C3%A3o%20IDESPINDOLA%20SISTEMAS){.button .light}
+:::
+
+::: {.band}
+::: {.content-block}
+## Sistema de Controle e Análise Tributária do ISS
+
+Ambiente integrado para tratamento de dados do Simples Nacional, do padrão nacional da NFS-e, de bases econômico-fiscais e de outros conjuntos de dados legitimamente disponibilizados ao Município. O foco está em inteligência fiscal, conformidade tributária e apoio aos procedimentos de autorregularização.
+
+### Dados integrados à rotina fiscal
+
+- Tratamento dos arquivos disponibilizados pelo TRANSFARQ do Simples Nacional.
+- Integração com serviços municipais do Ambiente de Dados Nacional (ADN), Cadastro Nacional de Contribuintes (CNC) e Emissor Nacional da NFS-e.
+- Cruzamentos fiscais e análise de bases econômico-fiscais e de Movimentação Financeira.
+- Relatórios analíticos e preparação de dados para notificações.
+- Apoio ao acompanhamento de ações de autorregularização no DTE-SN.
+
+### Registro do software
+
+Registrado perante o INPI sob o Processo nº **BR512024005264-0**, com o título **Sistema de Controle e Análise Tributária do ISS**, tendo Igor da Silva Espindola como titular e autor.
+:::
+:::
+
+::: {.content-block}
+## Da implantação à evolução da solução
+
+A disponibilização da plataforma é acompanhada de serviços técnicos ligados ao funcionamento do sistema e às rotinas da administração tributária municipal.
+
+- Implantação e parametrização conforme as rotinas do Município.
+- Atualização de leiautes e manutenção de regras de cruzamento.
+- Suporte à interpretação de arquivos fiscais e construção de rotinas de compliance.
+- Acompanhamento das ações de autorregularização.
+- Orientação técnica aos servidores e suporte à utilização da solução.
+
+## Vamos conversar sobre o seu município?
+
+[<i class="bi bi-envelope"></i> Entrar em contato](mailto:igorespindola91@gmail.com?subject=IDESPINDOLA%20SISTEMAS){.button .primary}
+[<i class="bi bi-instagram"></i> Instagram](https://www.instagram.com/idespindola){.button .light}
+:::

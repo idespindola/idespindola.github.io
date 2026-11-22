@@ -11,6 +11,10 @@ website:
     logo: imagens/LogoSemFundo.png
     logo-alt: "Logo Igor Espindola"
     left:
+      - href: sistemas.qmd
+        text: IDESPINDOLA SISTEMAS
+      - href: contador.qmd
+        text: Igor Contador
       - href: index.qmd
         text: Início
       - href: about.qmd

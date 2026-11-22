@@ -1,0 +1,54 @@
+---
+title: "Igor Contador"
+format: html
+---
+
+::: {.content-block}
+<span class="eyebrow">Igor Espindola · CRC-RJ 135764/O-4</span>
+
+# Igor Contador
+
+Contabilidade, consultoria e apoio técnico para empresas, municípios, advogados, engenheiros e pessoas físicas. Análises claras, cálculos fundamentados e organização documental para decisões com segurança.
+
+[Conhecer os serviços](servicos.qmd){.button .primary}
+[<i class="bi bi-envelope"></i> Falar com Igor](mailto:igorespindola91@gmail.com){.button .light}
+:::
+
+::: {.band}
+::: {.content-block}
+## Assistência técnica pericial para advogados
+
+**Precisão nos cálculos. Segurança na sua atuação.** Apoio técnico contábil em demandas trabalhistas e cíveis: liquidação de sentença, revisão de cálculos, pareceres para impugnação, cálculos individualizados em ações coletivas e cenários para acordos.
+
+Cálculos trabalhistas no **PJe-Calc**, incluindo verbas rescisórias, diferenças salariais, horas extras, adicionais e reflexos. Atendimento online em todo o Brasil.
+
+[Ver assistência pericial](servicos.qmd#assistência-técnica-pericial-para-advogados){.button .primary}
+
+## Consultoria em reforma tributária para municípios
+
+Diagnóstico de sistemas e rotinas fiscais, revisão de cadastros e processos, orientação para parametrização e validação de sistemas, apoio à integração com a NFS-e Nacional e capacitação de servidores.
+
+Do diagnóstico à execução: plano de ação, pareceres técnicos e acompanhamento das adequações.
+
+[Conhecer a consultoria](servicos.qmd#consultoria-em-reforma-tributária-para-municípios){.button .primary}
+:::
+:::
+
+::: {.content-block}
+## Regularização e contabilidade
+
+- **CNO/SERO:** parceria técnica com engenheiros e proprietários para regularização previdenciária de obras.
+- **Empresas:** abertura, contabilidade mensal, obrigações fiscais e gestão financeira.
+- **Pessoa física, MEI e autônomos:** organização fiscal, declarações e regularização de pendências.
+- **Certificado digital:** parceria para emissão online por videoconferência, direto pelo celular.
+- **Marca, software e patrimônio:** organização documental e orientação técnica.
+
+[Ver todos os serviços e parcerias](servicos.qmd){.button .primary}
+[<i class="bi bi-instagram"></i> Entrar em contato pelo Instagram](https://www.instagram.com/idespindola){.button .light}
+
+## Contabilidade e tecnologia
+
+Também sou fundador da **IDESPINDOLA SISTEMAS**, dedicada à construção de sistemas especialistas e automações fiscais.
+
+[Conhecer a IDESPINDOLA SISTEMAS](sistemas.qmd){.button .light}
+:::

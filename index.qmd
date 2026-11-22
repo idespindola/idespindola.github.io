@@ -12,8 +12,8 @@ format: html
 Sou contador, fiscal de tributos municipal, professor de formação e fundador da IDESPINDOLA SISTEMAS, construindo sistemas especialistas para transformar rotinas fiscais em inteligência prática.
 
 ::: {.action-row}
-[Conheça meus projetos](projetos.qmd){.button .primary}
-[Fale comigo](about.qmd){.button .secondary}
+[IDESPINDOLA SISTEMAS](sistemas.qmd){.button .primary}
+[Igor Contador](contador.qmd){.button .secondary}
 :::
 
 ::: {.stats}

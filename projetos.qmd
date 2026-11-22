@@ -17,7 +17,8 @@ Projetos que nascem de problemas concretos: cruzar dados, reduzir retrabalho, ap
 ::: {.card}
 ### Sistema de Controle e Análise Tributária do ISS
 
-[<i class="bi bi-play-circle"></i> Assistir à apresentação](https://youtu.be/Mf6B1uL5oRg){.button .primary}
+[<i class="bi bi-play-circle"></i> Assistir à apresentação](https://youtu.be/fqbky3MAeWc){.button .primary}
+[Conhecer a IDESPINDOLA SISTEMAS](sistemas.qmd){.button .light}
 
 Solução concebida para uso da Administração Tributária Municipal, reunindo em ambiente integrado funcionalidades de tratamento de dados do Simples Nacional, padrão nacional da NFS-e, bases econômico-fiscais e outros conjuntos de dados legitimamente disponibilizados ao Município.
 
