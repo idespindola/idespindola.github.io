@@ -13,7 +13,7 @@ Sou contador, fiscal de tributos municipal, professor de formação e fundador d
 
 ::: {.action-row}
 [IDESPINDOLA SISTEMAS](sistemas.qmd){.button .primary}
-[Igor Contador](contador.qmd){.button .secondary}
+[Igor Contador](https://contador.idespindola.com.br){.button .secondary}
 :::
 
 ::: {.stats}
