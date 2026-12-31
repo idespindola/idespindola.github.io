@@ -49,7 +49,7 @@ A disponibilização da plataforma é acompanhada de serviços técnicos ligados
 
 ## IDEspindola SEI
 
-Extensões de navegador para resumo de processos e inclusão de anexos em lote no SEI. Disponíveis para Firefox, Chrome e Opera, com instruções de instalação e downloads da versão 1.0.6.
+Extensões de navegador para resumo de processos e inclusão de anexos em lote no SEI. Disponíveis para Firefox, Chrome e Opera no desktop (versão 1.0.6) e Firefox para Android (versão 1.0.0), com instruções de instalação e downloads.
 
 [<i class="bi bi-download"></i> Baixar IDEspindola SEI](sei/index.html){.button .primary}
 
