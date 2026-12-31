@@ -47,6 +47,12 @@ A disponibilização da plataforma é acompanhada de serviços técnicos ligados
 - Acompanhamento das ações de autorregularização.
 - Orientação técnica aos servidores e suporte à utilização da solução.
 
+## IDEspindola SEI
+
+Extensões de navegador para resumo de processos e inclusão de anexos em lote no SEI. Disponíveis para Firefox, Chrome e Opera, com instruções de instalação e downloads da versão 1.0.6.
+
+[<i class="bi bi-download"></i> Baixar IDEspindola SEI](sei/index.html){.button .primary}
+
 ## Vamos conversar sobre o seu município?
 
 [<i class="bi bi-envelope"></i> Entrar em contato](mailto:igorespindola91@gmail.com?subject=IDESPINDOLA%20SISTEMAS){.button .primary}

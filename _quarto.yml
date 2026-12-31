@@ -2,6 +2,8 @@ lang: pt-BR
 
 project:
   type: website
+  resources:
+    - sei/**
   output-dir: docs  # necessário para GitHub Pages
 
 website:
